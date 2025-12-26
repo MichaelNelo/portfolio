@@ -1,0 +1,3 @@
+[submodule "vendor/eio_js"]
+	path = vendor/eio_js
+	url = https://github.com/ocaml-multicore/eio_js.git
