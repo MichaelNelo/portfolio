@@ -1,0 +1,21 @@
+# Build outputs
+_build/
+_opam/
+*.install
+
+# Node.js
+node_modules/
+
+# JS compilation (js_of_ocaml + bundler)
+*.bc.js
+*.bundle.js
+*.bundle.js.map
+
+# Editor/IDE
+.merlin
+.dir-locals.el
+*~
+\#*\#
+
+# OS
+.DS_Store

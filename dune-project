@@ -22,21 +22,21 @@
  (depends
   ocaml
   reason
+  js_of_ocaml
+  js_of_ocaml-ppx
+  brr
   dream
   tyxml-jsx
   notty
-  brr
   eio
   eio_main
-  js_of_ocaml
-  js_of_ocaml-ppx
+  domainslib
   base
   (merlin :with-dev-setup)
   (utop :with-dev-setup)
   (ocp-indent :with-dev-setup)
-  (dune :build)
+  (dune :with-build)
   (ocamlformat :with-dev-setup)
-  (ocaml-lsp-server :with-dev-setup)
-  (watchexec :with-dev-setup))
+  (ocaml-lsp-server :with-dev-setup))
  (tags
   (web tui portfolio)))

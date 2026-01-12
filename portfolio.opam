@@ -9,22 +9,22 @@ tags: ["web" "tui" "portfolio"]
 depends: [
   "ocaml"
   "reason"
+  "js_of_ocaml"
+  "js_of_ocaml-ppx"
+  "brr"
   "dream"
   "tyxml-jsx"
   "notty"
-  "brr"
   "eio"
   "eio_main"
-  "js_of_ocaml"
-  "js_of_ocaml-ppx"
+  "domainslib"
   "base"
   "merlin" {with-dev-setup}
   "utop" {with-dev-setup}
   "ocp-indent" {with-dev-setup}
-  "dune" {>= "3.20" & build}
+  "dune" {>= "3.20" & with-build}
   "ocamlformat" {with-dev-setup}
   "ocaml-lsp-server" {with-dev-setup}
-  "watchexec" {with-dev-setup}
   "odoc" {with-doc}
 ]
 build: [
