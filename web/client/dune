@@ -1,0 +1,8 @@
+(executable
+ (name client)
+ (modes js)
+ (libraries eio eio_js_backend tui_eio tui_js notty tui app)
+ (preprocess
+  (pps js_of_ocaml-ppx))
+ (js_of_ocaml
+  (flags --enable=effects)))

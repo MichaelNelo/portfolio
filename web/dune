@@ -1,0 +1,12 @@
+(executable
+ (name server)
+ (public_name portfolio.web)
+ (libraries dream tyxml)
+ (preprocess
+  (pps tyxml-jsx)))
+
+(rule
+ (mode promote)
+ (deps client/client.bc.js)
+ (target client.bc.js)
+ (action (copy %{deps} %{target})))
