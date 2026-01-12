@@ -1,0 +1,3 @@
+(library
+ (name tui_eio)
+ (libraries tui eio))

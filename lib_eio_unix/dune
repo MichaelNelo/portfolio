@@ -1,0 +1,4 @@
+(library
+ (name tui_eio_unix)
+ (modes byte native)
+ (libraries tui tui_unix eio eio_main notty notty.unix))

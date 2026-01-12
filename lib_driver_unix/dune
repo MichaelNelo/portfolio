@@ -1,0 +1,4 @@
+(library
+ (name tui_unix)
+ (modes byte native)
+ (libraries tui notty notty.unix domainslib))
