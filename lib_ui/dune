@@ -1,0 +1,4 @@
+(library
+ (name tui)
+ (modes byte native)
+ (libraries notty base))
