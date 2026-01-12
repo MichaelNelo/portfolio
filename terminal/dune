@@ -1,0 +1,4 @@
+(executable
+ (name main)
+ (public_name portfolio.terminal)
+ (libraries app tui_eio tui_eio_unix eio_main))
