@@ -1,0 +1,10 @@
+(executable
+ (name sync_demo)
+ (modes byte exe)
+ (modules sync_demo)
+ (libraries tui tui_unix))
+
+(executable
+ (name eio_demo)
+ (modules eio_demo)
+ (libraries tui tui_eio tui_eio_unix eio_main))
